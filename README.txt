@@ -1,15 +1,8 @@
-MoveFlex 5.0 — PWA (GitHub Pages)
+MoveFlex 7.0 – penki puslapiai: Profilis, Treniruotė, Progresas, Pagalba, Biblioteka.
 
-NAUJIENA:
-- Daugiau nei vienas inventoriaus tipas (žymimieji langeliai).
-- 60 min. treniruotės pasirinkimas.
-- Aiškus plano sugeneravimo patvirtinimas.
-- Iliustraciniai pratimų vaizdai ir PDF eksportas per naršyklės „Print / Save as PDF“.
-- Atnaujinta vizualinė kūno sričių schema (ne diagnozė).
-
-GitHub: įkelkite VISUS šio aplanko failus į pagrindinį „moveflex“ saugyklos katalogą, pasirinkite pakeisti esamus failus ir patvirtinkite „Commit changes“.
+Į GitHub saugyklos pagrindinį aplanką įkelti VISUS šio ZIP failus.
 GitHub Pages: Settings > Pages > Deploy from branch > main > / (root).
-
-PDF: sugeneravus treniruotę, paspauskite „Išsaugoti PDF su nuotraukomis“. iPhone spausdinimo peržiūroje pasidalinkite PDF ir pasirinkite „Save to Files“.
-
-SVARBU: 9 nuotraukos yra iliustraciniai pavyzdžiai, kartojami pagal judesio grupę; tai nėra 119 individualiai nufotografuotų pratimų. Norint kiekvieno pratimo tikslios nuotraukos reikalingas atskiras patikrintas licencijuotas katalogas.
+Išsaugojimas: localStorage, tik šiame įrenginyje; įdiegtos PWA duomenys gali būti atskiri nuo Safari duomenų.
+Profilio įsiminimas valdomas pačioje programėlėje.
+Skausmo informacija nėra medicininė diagnozė. Figūros perimtos iš MoveFlex 6.1.
+PDF: atidaryti planą > spausdinimas > išsaugoti kaip PDF; nuotraukos yra iliustracinės.
