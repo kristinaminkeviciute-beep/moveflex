@@ -8,3 +8,5 @@ Skausmo informacija nėra medicininė diagnozė. Figūros perimtos iš MoveFlex 
 PDF: atidaryti planą > spausdinimas > išsaugoti kaip PDF; nuotraukos yra iliustracinės.
 
 MoveFlex 8: planinis laikas suskaičiuojamas iš apšilimo, jėgos, mobilumo ir poilsio. Plane rodomas laikas kiekvienam pratimui, trūkstama trukmė aiškiai nurodoma.
+
+10.0: Nuotraukos priskiriamos tik tiksliam pratimo pavadinimui (9 pavyzdžiai). Kitiems pratimams rodoma unikali vardinė pratimo kortelė, NE neteisinga kito pratimo nuotrauka. PDF rodo tą patį vaizdą.
