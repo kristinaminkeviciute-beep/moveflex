@@ -1,0 +1,1 @@
+Išskleiskite ZIP. Įkelkite šio aplanko turinį į statinį HTTPS hostingą (pvz. https://app.netlify.com/drop). iPhone: Safari atidarykite gautą adresą, Bendrinti > Pridėti prie pradžios ekrano. Internetas reikalingas išoriniams šaltiniams. Duomenys saugomi vietinėje naršyklėje; iš seno HTML automatiškai neperkeliami.
