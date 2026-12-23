@@ -6,3 +6,5 @@ Išsaugojimas: localStorage, tik šiame įrenginyje; įdiegtos PWA duomenys gali
 Profilio įsiminimas valdomas pačioje programėlėje.
 Skausmo informacija nėra medicininė diagnozė. Figūros perimtos iš MoveFlex 6.1.
 PDF: atidaryti planą > spausdinimas > išsaugoti kaip PDF; nuotraukos yra iliustracinės.
+
+MoveFlex 8: planinis laikas suskaičiuojamas iš apšilimo, jėgos, mobilumo ir poilsio. Plane rodomas laikas kiekvienam pratimui, trūkstama trukmė aiškiai nurodoma.
